@@ -5,7 +5,7 @@
 //  비워 두면 '체험 모드'(이 브라우저에만 저장)로 열립니다.
 // ─────────────────────────────────────────────────────────────
 window.JAEJAL_CONFIG = {
-  apiUrl: "https://script.google.com/macros/s/AKfycbw86swpnPcQmvFUMHQOQGEXEQur7kYxuzecxEnQ3PAFw_-ZgX0-TxmZJ4viAFqO9-eH/exec",
+  apiUrl: "https://script.google.com/macros/s/AKfycbxjXB5vz7dEhAxDLu6nWQ1Emi2Uws3YgamwdfSVz_21gBmEsv5Mn0Et_uLa_Qp6SPrt/exec",
   // 화면 위·아래에 보이는 앱 이름 (바꾸고 싶으면 여기만 고치면 돼요)
   appName: "재잘재잘 연구책방",
 };
